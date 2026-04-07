@@ -1,0 +1,60 @@
+/* Banner */
+.about-banner {
+  background: linear-gradient(to right, #ff6600, #ff8533);
+  color: white;
+  text-align: center;
+  padding: 60px 20px;
+}
+
+.about-banner h1 {
+  font-size: 36px;
+}
+
+/* Content */
+.about-content .container {
+  padding: 40px 30px;
+}
+
+.about-box {
+  margin-bottom: 30px;
+}
+
+.about-box h2 {
+  color: #ff6600;
+  margin-bottom: 10px;
+}
+
+/* Stats */
+.about-stats {
+  background: #f8f8f8;
+  padding: 40px 0;
+}
+
+.about-stats .container {
+  display: flex;
+  justify-content: space-around;
+  text-align: center;
+}
+
+.stat h2 {
+  color: #ff6600;
+  font-size: 28px;
+}
+
+/* Team */
+.about-team {
+  padding: 40px 20px;
+  text-align: center;
+}
+
+.team-container {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  margin-top: 20px;
+}
+
+.member img {
+  border-radius: 50%;
+  margin-bottom: 10px;
+}

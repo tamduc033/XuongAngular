@@ -1,0 +1,23 @@
+<div class="product-item">
+  <div class="product-img">
+    <img [src]="product.image" alt="product">
+    <span class="badge">Sale</span>
+  </div>
+
+  <div class="product-info">
+    <h3 class="product-name">{{product.name}}</h3>
+
+    <div class="price">
+      <span class="current-price"> {{ product.sale.toLocaleString('vi-VN') }}đ</span>
+      <span class="old-price"> {{ product.price.toLocaleString('vi-VN') }}đ</span>
+    </div>
+
+    <div class="sold">
+      Đã bán: 120
+    </div>
+
+    <button class="main-btn" onclick="addToCart()">
+      Thêm vào giỏ hàng
+    </button>
+  </div>
+</div>

@@ -1,0 +1,53 @@
+<div class="admin-container">
+  <!-- Sidebar -->
+  <app-sidebar></app-sidebar>
+
+  <!-- Content -->
+  <div class="admin-content">
+    <!-- Form thêm sản phẩm -->
+    <div class="add-product-form">
+      <h2>Thêm sản phẩm mới</h2>
+      <form>
+        <input type="text" placeholder="Tên sản phẩm" formControlName="name" required>
+        <input type="text" placeholder="URL hình ảnh" formControlName="image">
+        <input type="text" placeholder="Mô tả" formControlName="description">
+        <input type="number" placeholder="Giá gốc" formControlName="price" required>
+        <input type="number" placeholder="Giá sale" formControlName="sale">
+        <input type="number" placeholder="Category ID" formControlName="categoryId">
+        <button type="submit">Thêm sản phẩm</button>
+      </form>
+    </div>
+
+    <!-- Table danh sách sản phẩm -->
+    <div class="product-table">
+      <h2>Danh sách sản phẩm</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>ID</th>
+            <th>Ảnh</th>
+            <th>Tên</th>
+            <th>Giá gốc</th>
+            <th>Giá sale</th>
+            <th>Category</th>
+            <th>Action</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr *ngFor="let p of productList" >
+            <td>{{p.id}}</td>
+            <td><img src="{{p.image}}" alt=""></td>
+            <td>{{p.name}}</td>
+            <td>{{p.price.toLocaleString('vi-VN')}} VND</td>
+            <td>{{p.sale.toLocaleString('vi-VN')}} VND</td>
+            <td>{{p.categoryId}}</td>
+            <td>
+              <button >Sửa</button>
+              <button >Xóa</button>
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</div>
